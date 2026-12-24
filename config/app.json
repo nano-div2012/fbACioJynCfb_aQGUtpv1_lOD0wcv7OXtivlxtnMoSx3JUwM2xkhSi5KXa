@@ -1,6 +1,8 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "PIJAR",
+  "packageName": "com.pijarapk.pijargueh",
+  "orientation": "portrait",
+  "permissions": [
+    "wake_lock"
+  ]
 }
